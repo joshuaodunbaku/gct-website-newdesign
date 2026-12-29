@@ -5,9 +5,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { contactSchema } from "@/schemas/forms";
 import {
   submitEnquiry,
-  isEnquiryConfigured,
   programmeOptions,
-  siteInfo,
 } from "@/services/formService";
 
 export default function ContactForm() {
@@ -15,8 +13,9 @@ export default function ContactForm() {
   const programmeParam = searchParams.get("programme") || "";
   const decodedProgramme = decodeURIComponent(programmeParam);
 
-  const [status, setStatus] = useState("idle"); // idle | submitting | success | error | unconfigured
+  const [status, setStatus] = useState("idle"); // idle | submitting | success | error
   const [serverError, setServerError] = useState("");
+  const [sentVia, setSentVia] = useState("endpoint");
 
   const {
     register,
@@ -36,15 +35,10 @@ export default function ContactForm() {
 
   const onSubmit = async (values) => {
     setServerError("");
-
-    if (!isEnquiryConfigured()) {
-      setStatus("unconfigured");
-      return;
-    }
-
     setStatus("submitting");
     try {
-      await submitEnquiry(values);
+      const via = await submitEnquiry(values);
+      setSentVia(via);
       setStatus("success");
       reset();
     } catch {
@@ -58,7 +52,14 @@ export default function ContactForm() {
   if (status === "success") {
     return (
       <div className="form-success-box" role="status">
-        Thank you — your enquiry has been sent. We&apos;ll get back to you soon.
+        {sentVia === "mailto" ? (
+          <>
+            Thank you! Your email app should now open with your enquiry
+            addressed to us. If it didn&apos;t open, email us directly.
+          </>
+        ) : (
+          "Thank you! Your enquiry has been sent. We'll get back to you soon."
+        )}
       </div>
     );
   }
@@ -168,34 +169,9 @@ export default function ContactForm() {
       </button>
 
       <p className="form-privacy">
-        Your information will only be used to respond to your enquiry.
+        Your information will only be used to respond to your enquiry. The
+        form opens your email app with the message pre-filled.
       </p>
-
-      {status === "unconfigured" && (
-        <div className="form-success-box" role="status">
-          <p className="mb-2">
-            <strong>Online submission is not configured yet.</strong> To make
-            sure your enquiry reaches us, contact us directly:
-          </p>
-          <p className="mb-2">
-            <a href={`mailto:${siteInfo.email}`}>{siteInfo.email}</a>
-            {" · "}
-            <a href={`tel:${siteInfo.phone.replace(/\s/g, "")}`}>
-              {siteInfo.phone}
-            </a>
-          </p>
-          <p className="mb-0">
-            <a
-              href={siteInfo.whatsapp}
-              target="_blank"
-              rel="noreferrer"
-              className="btn btn-ghost"
-            >
-              Chat on WhatsApp
-            </a>
-          </p>
-        </div>
-      )}
     </form>
   );
 }

@@ -1,4 +1,4 @@
-# GCTechies — Website
+# GCTechies | Website
 
 Marketing site for GCTechies, a technology education platform. Built with
 React 19, Vite, React Router, Bootstrap 5.3 and custom CSS.
@@ -48,14 +48,14 @@ src/
 ├── sections/       # Page-specific sections (home/about/contact)
 ├── services/       # Form submission layer (swap mock for real API)
 ├── seo/            # React Helmet SEO component
-└── styles/         # global.css — design tokens + component styles
+└── styles/         # global.css: design tokens + component styles
 ```
 
 ## Forms
 
 The contact and newsletter forms validate with Zod and submit through
 `src/services/formService.js`. Until `VITE_API_BASE_URL` is set (see
-`.env.example`), submissions report that the endpoint is not configured —
+`.env.example`), submissions report that the endpoint is not configured -
 no fake success is shown. The contact form accepts `?programme=<name>`
 for preselecting a programme of interest.
 

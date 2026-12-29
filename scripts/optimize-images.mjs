@@ -10,7 +10,7 @@ const DIR = path.resolve("src/assets/inSession");
 const MAX_EDGE = 1600;
 const QUALITY = 78;
 
-const files = (await readdir(DIR)).filter((f) => f.toLowerCase().endsWith(".jpg"));
+const files = (await readdir(DIR)).filter((f) => /\.jpe?g$/i.test(f));
 
 let before = 0;
 let after = 0;

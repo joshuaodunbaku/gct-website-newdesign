@@ -1,4 +1,4 @@
-import pic2 from "@/assets/inSession/KGV_3298.jpg";
+import pic2 from "@/assets/inSession/KGV_3298.jpeg";
 import reactLogo from "@/assets/images/react-original.svg";
 import jsLogo from "@/assets/images/javascript-original.svg";
 import Reveal from "@/components/ui/Reveal";

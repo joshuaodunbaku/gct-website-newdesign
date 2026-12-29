@@ -1,4 +1,4 @@
-import storyImg from "@/assets/inSession/KGV_3210.jpg";
+import storyImg from "@/assets/inSession/KGV_3286.jpeg";
 import Reveal from "@/components/ui/Reveal";
 
 export default function StorySection() {
@@ -32,6 +32,8 @@ export default function StorySection() {
                     src={storyImg}
                     alt="GCTechies learners in a session"
                     className="w-100 rounded-4"
+                    loading="lazy"
+                    decoding="async"
                     style={{ height: "clamp(26rem, 50vw, 31rem)", objectFit: "cover", display: "block" }}
                   />
                 </div>

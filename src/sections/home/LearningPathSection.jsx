@@ -1,5 +1,5 @@
 import { LEARNING_PATH } from "@/data/content";
-import pathImg from "@/assets/inSession/KGV_3236.jpg";
+import pathImg from "@/assets/inSession/KGV_3238.jpg";
 import Reveal from "@/components/ui/Reveal";
 
 export default function LearningPathSection() {

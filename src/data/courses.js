@@ -1,7 +1,19 @@
 import html5 from "@/assets/images/html5-original.svg";
-import javascript from "@/assets/images/javascript-original.svg";
+import css3 from "@/assets/images/css3-original.svg";
+import bootstrap from "@/assets/images/bootstrap-original.svg";
 import reactLogo from "@/assets/images/react-original.svg";
+import leetcode from "@/assets/images/leetcode-original.svg";
+import nodejs from "@/assets/images/nodejs-original.svg";
+import javascript from "@/assets/images/javascript-original.svg";
+import mysql from "@/assets/images/mysql-original.svg";
+import java from "@/assets/images/java-original.svg";
+import reactnative from "@/assets/images/reactnative-original.svg";
 import github from "@/assets/images/github-original.svg";
+import codepen from "@/assets/images/codepen-original.svg";
+import burpsuite from "@/assets/images/burpsuite-original.svg";
+import postgresql from "@/assets/images/postgresql-original.svg";
+import terraform from "@/assets/images/terraform-original.svg";
+import kubernetes from "@/assets/images/kubernetes-original.svg";
 
 // Icons are either a Bootstrap Icons class ("bi-…") or an imported SVG asset.
 export const categories = [
@@ -41,7 +53,7 @@ export const courses = [
   {
     slug: "css",
     name: "CSS",
-    icon: "bi-filetype-css",
+    icon: css3,
     categories: ["Web Design", "Front-End"],
     level: "Beginner",
     shortDescription:
@@ -61,7 +73,7 @@ export const courses = [
   {
     slug: "bootstrap",
     name: "Bootstrap",
-    icon: "bi-bootstrap",
+    icon: bootstrap,
     categories: ["Framework", "Web Design", "Front-End"],
     level: "Beginner",
     shortDescription:
@@ -107,7 +119,7 @@ export const courses = [
   {
     slug: "data-structures-and-algorithms",
     name: "Data Structures and Algorithms",
-    icon: "bi-diagram-3",
+    icon: leetcode,
     categories: ["Database Management", "Web Development", "Back-End"],
     level: "Intermediate",
     shortDescription:
@@ -116,7 +128,7 @@ export const courses = [
       "Learning data structures and algorithms enables efficient, optimised computer programs. This programme covers algorithm analysis, design techniques and core data structures.",
     note: "Discrete Mathematics is included as a prerequisite.",
     additionalInfo:
-      "Materials used include Introduction to Algorithms (CLRS), Introduction to Algorithms — A Creative Approach (Udi Manber), and Discrete Mathematics & Its Applications (Kenneth H. Rosen).",
+      "Materials used include Introduction to Algorithms (CLRS), Introduction to Algorithms: A Creative Approach (Udi Manber), and Discrete Mathematics & Its Applications (Kenneth H. Rosen).",
     topics: [
       "Analysis of algorithms (time and space complexity)",
       "Divide and conquer",
@@ -133,7 +145,7 @@ export const courses = [
   {
     slug: "nodejs",
     name: "Node.js",
-    icon: "bi-hdd-network",
+    icon: nodejs,
     categories: ["Database Management", "Web Development", "Back-End"],
     level: "Intermediate",
     shortDescription:
@@ -162,7 +174,7 @@ export const courses = [
     categories: ["Web Development", "Web Design", "Front-End"],
     level: "Beginner",
     shortDescription:
-      "The programming language of the web — variables, functions, objects and more.",
+      "The programming language of the web: variables, functions, objects and more.",
     description:
       "JavaScript enables dynamic, interactive web content. This programme covers variables, data types, control flow, objects, arrays, functions, OOP and modern ES6 tooling.",
     topics: [
@@ -179,7 +191,7 @@ export const courses = [
   {
     slug: "mysql-database-management",
     name: "Database Management System (MySQL)",
-    icon: "bi-database",
+    icon: mysql,
     categories: ["Database Management", "Web Development"],
     level: "Intermediate",
     shortDescription:
@@ -204,7 +216,7 @@ export const courses = [
   {
     slug: "java",
     name: "Java",
-    icon: "bi-filetype-java",
+    icon: java,
     categories: ["Software Development", "Back-End"],
     level: "Intermediate",
     shortDescription:
@@ -229,7 +241,7 @@ export const courses = [
   {
     slug: "mobile-app-development-react-native",
     name: "Mobile App Development with React Native",
-    icon: "bi-phone",
+    icon: reactnative,
     categories: ["Software Development"],
     level: "Intermediate",
     shortDescription:
@@ -272,7 +284,7 @@ export const courses = [
   {
     slug: "web-programming",
     name: "Web Programming",
-    icon: "bi-globe",
+    icon: codepen,
     categories: ["Software Development", "Web Development"],
     level: "Intermediate",
     shortDescription:
@@ -293,13 +305,13 @@ export const courses = [
   {
     slug: "cybersecurity",
     name: "Cybersecurity",
-    icon: "bi-shield-lock",
+    icon: burpsuite,
     categories: ["Software Engineering", "Back-End"],
     level: "Beginner",
     shortDescription:
       "Fundamentals of protecting systems, networks and data from cyber threats.",
     description:
-      "Computer security — also called cybersecurity or information technology security — is the protection of computer systems and networks from malicious attack. This programme introduces the principles of securing digital systems.",
+      "Computer security (also called cybersecurity or information technology security) is the protection of computer systems and networks from malicious attack. This programme introduces the principles of securing digital systems.",
     tutor: "Ibrahim Adubi",
     featured: true,
     isNew: true,
@@ -310,7 +322,7 @@ export const courses = [
   {
     slug: "sql",
     name: "SQL",
-    icon: "bi-table",
+    icon: postgresql,
     categories: ["Database Management", "Web Development", "Back-End"],
     level: "Beginner",
     shortDescription: "Query and manage relational data with SQL.",
@@ -334,7 +346,7 @@ export const courses = [
   {
     slug: "system-design",
     name: "System Design",
-    icon: "bi-diagram-2",
+    icon: terraform,
     categories: ["Software Engineering", "Back-End"],
     level: "Advanced",
     shortDescription:
@@ -360,7 +372,7 @@ export const courses = [
   {
     slug: "microservices",
     name: "Microservices",
-    icon: "bi-bezier2",
+    icon: kubernetes,
     categories: ["Software Development", "Back-End"],
     level: "Advanced",
     shortDescription:

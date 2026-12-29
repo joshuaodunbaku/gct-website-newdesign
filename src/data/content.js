@@ -124,13 +124,6 @@ export const JOURNEY = [
   },
 ];
 
-export const TECH_ITEMS = [
-  { name: "React", image: reactLogo },
-  { name: "JavaScript", image: javascript },
-  { name: "Next.js", image: nextjs },
-  { name: "Tailwind", image: tailwind },
-];
-
 export const TEACH_ITEMS = [
   { name: "HTML", image: html5 },
   { name: "JavaScript", image: javascript },

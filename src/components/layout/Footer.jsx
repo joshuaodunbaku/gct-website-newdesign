@@ -74,7 +74,7 @@ export default function Footer() {
               <span className="footer-brand__name">GCTechies</span>
             </Link>
             <p className="footer-brand__sub">
-              {siteInfo.name} — {siteInfo.tagline}. Practical technology
+              {siteInfo.name}. {siteInfo.tagline}. Practical technology
               training designed to help you learn, build and grow.
             </p>
             <div className="footer-tags">

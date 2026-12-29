@@ -3,13 +3,13 @@ import Seo from "@/seo/Seo";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import Reveal from "@/components/ui/Reveal";
-import whyImg from "@/assets/inSession/KGV_3317.jpg";
+import whyImg from "@/assets/inSession/KGV_3346-2.jpg";
 
 const methodology = [
   {
     step: "01",
     title: "Structured curriculum",
-    text: "Every programme follows a sequenced syllabus that moves learners from core concepts to applied practice — no gaps, no guesswork.",
+    text: "Every programme follows a sequenced syllabus that moves learners from core concepts to applied practice, with no gaps and no guesswork.",
   },
   {
     step: "02",
@@ -42,7 +42,7 @@ export default function WhyChooseUsPage() {
     <>
       <Seo
         title="Why Choose Us"
-        description="Discover GCTechies' training approach — structured curricula, practical learning and focused technical instruction."
+        description="Discover GCTechies' training approach: structured curricula, practical learning and focused technical instruction."
         path="/why-choose-us"
       />
       <Header />

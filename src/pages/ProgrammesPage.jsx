@@ -54,7 +54,7 @@ export default function ProgrammesPage() {
     <>
       <Seo
         title="Programmes"
-        description="Browse all GCTechies training programmes — web development, software engineering, databases and cybersecurity."
+        description="Browse all GCTechies training programmes: web development, software engineering, databases and cybersecurity."
         path="/programmes"
       />
       <Header />
@@ -76,7 +76,7 @@ export default function ProgrammesPage() {
                   </h1>
                   <p className="page-hero__sub">
                     Structured ICT courses designed to build practical,
-                    career-relevant technical skills — from your first website
+                    career-relevant technical skills, from your first website
                     to production systems.
                   </p>
                 </div>

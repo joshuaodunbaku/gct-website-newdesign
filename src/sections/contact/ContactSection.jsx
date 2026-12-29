@@ -59,16 +59,6 @@ export default function ContactSection() {
                   <p className="contact-info__value">{siteInfo.location}</p>
                 </div>
 
-                <div className="contact-map">
-                  <iframe
-                    title="GCTechies location map"
-                    src={siteInfo.mapsUrl}
-                    loading="lazy"
-                    referrerPolicy="no-referrer-when-downgrade"
-                    allowFullScreen
-                  />
-                </div>
-
                 <div className="contact-info__divider">
                   {siteInfo.name}
                   <br />

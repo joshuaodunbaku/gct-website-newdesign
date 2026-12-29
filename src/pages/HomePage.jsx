@@ -14,7 +14,7 @@ export default function HomePage() {
     <>
       <Seo
         title="Learn to Build"
-        description="GCTechies — learn coding through structured training and practical projects. From HTML & CSS to React and Next.js."
+        description="GCTechies: learn coding through structured training and practical projects. From HTML & CSS to React and Next.js."
       />
       <Header />
       <main className="min-vh-100 overflow-hidden" style={{ background: "var(--bg-page)", color: "var(--ink)" }}>

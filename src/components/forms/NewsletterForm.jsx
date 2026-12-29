@@ -59,7 +59,7 @@ export default function NewsletterForm() {
       )}
       {unconfigured && (
         <p className="form-note" role="status">
-          Online signup isn&apos;t configured yet — email us at{" "}
+          Online signup isn&apos;t configured yet. Email us at{" "}
           <a href={`mailto:${siteInfo.email}`}>{siteInfo.email}</a>
         </p>
       )}

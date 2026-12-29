@@ -24,10 +24,10 @@ export default function TermsPage() {
 
       <h2>3. Programme Information</h2>
       <p>
-        Programme details — including curricula, fees, durations, schedules,
-        entry requirements and certification — are provided for general
-        guidance. Some details are marked as &quot;to be confirmed&quot; and
-        remain provisional until officially confirmed by the institute.
+        Programme details, including curricula, fees, durations, schedules,
+        entry requirements and certification, are provided for general
+        guidance. Some details are provisional and highlighted in red until
+        officially confirmed by the institute.
       </p>
 
       <h2>4. Fees and Payment</h2>
@@ -46,8 +46,8 @@ export default function TermsPage() {
 
       <h2>6. Intellectual Property</h2>
       <p>
-        All content on this website — including text, images, logos and
-        design — is the property of {siteInfo.name} or its licensors and may
+        All content on this website, including text, images, logos and
+        design, is the property of {siteInfo.name} or its licensors and may
         not be reproduced without permission.
       </p>
 

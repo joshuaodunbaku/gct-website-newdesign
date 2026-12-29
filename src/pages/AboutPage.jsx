@@ -7,7 +7,6 @@ import MissionSection from "@/sections/about/MissionSection";
 import ValuesSection from "@/sections/about/ValuesSection";
 import JourneySection from "@/sections/about/JourneySection";
 import TeachSection from "@/sections/about/TeachSection";
-import GallerySection from "@/sections/about/GallerySection";
 import AboutCtaSection from "@/sections/about/AboutCtaSection";
 
 export default function AboutPage() {
@@ -29,7 +28,6 @@ export default function AboutPage() {
         <ValuesSection />
         <JourneySection />
         <TeachSection />
-        <GallerySection />
         <AboutCtaSection />
       </main>
       <Footer />

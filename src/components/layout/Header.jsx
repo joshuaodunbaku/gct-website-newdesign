@@ -102,7 +102,7 @@ export default function Header() {
                         className="nav-dropdown__item nav-dropdown__item--accent"
                       >
                         Cybersecurity Professional Training
-                        <span className="pill pill--sm pill--new">New</span>
+                        <span className="pill pill--sm pill--new">Hot</span>
                       </Link>
                     )}
                     <Link

@@ -1,11 +1,11 @@
-import cyberImg from "@/assets/inSession/KGV_3290.jpg";
+import cyberImg from "@/assets/inSession/KGV_3290.jpeg";
 
 export const cybersecurityProgramme = {
   name: "Cybersecurity Professional Training",
   shortName: "Cybersecurity",
   slug: "cybersecurity",
   fee: "₦500,000",
-  feeNote: "Programme fee — payment plan options available on enquiry",
+  feeNote: "Payment plan options available on enquiry",
   image: cyberImg,
   imageAlt: "Cybersecurity professional training",
   isNew: true,
@@ -21,7 +21,7 @@ export const cybersecurityProgramme = {
     eyebrow: "Programme Overview",
     title: "What is cybersecurity, and why does it matter?",
     paragraphs: [
-      "Cybersecurity — also called information technology security or computer security — is the practice of protecting computer systems, networks, programs and data from unauthorised access, theft, damage and disruption.",
+      "Cybersecurity (also called information technology security or computer security) is the practice of protecting computer systems, networks, programs and data from unauthorised access, theft, damage and disruption.",
       "As organisations and individuals conduct more of their lives online, the potential impact of cyber threats continues to grow. From phishing and ransomware to network intrusions and data breaches, the need for professionals who understand how to defend digital systems has never been greater.",
       "This programme is designed to give participants a structured foundation in cybersecurity: how threats work, how systems are protected, and how security professionals detect, respond to and recover from incidents.",
     ],
@@ -37,7 +37,7 @@ export const cybersecurityProgramme = {
       },
       {
         title: "Data protection",
-        text: "Personal, financial and business data are valuable targets. Understanding how data is protected — and where protections fail — is a core professional skill.",
+        text: "Personal, financial and business data are valuable targets. Understanding how data is protected, and where protections fail, is a core professional skill.",
       },
       {
         title: "Network vulnerabilities",
@@ -93,10 +93,21 @@ export const cybersecurityProgramme = {
 
   programmeInfo: [
     { label: "Programme fee", value: "₦500,000" },
-    { label: "Duration", value: "To be confirmed" },
-    { label: "Training format", value: "To be confirmed" },
-    { label: "Entry requirements", value: "To be confirmed" },
-    { label: "Certification", value: "To be confirmed" },
+    // {
+    //   label: "Duration",
+    //   value: "12 Weeks",
+    //   unconfirmed: true,
+    // },
+    {
+      label: "Training format",
+      value: "Online, Physical Classes",
+      unconfirmed: true,
+    },
+    {
+      label: "Entry requirements",
+      value: "Basic Computer Literacy",
+      unconfirmed: true,
+    },
   ],
 
   faqs: [
@@ -113,22 +124,22 @@ export const cybersecurityProgramme = {
     {
       question: "Will I receive a certification?",
       answer:
-        "Certification details are still being confirmed by the institute. We will update this page once the position is finalised.",
+        "Yes, participants receive a Certificate of Completion at the end of the programme.",
     },
     {
       question: "How long does the programme take?",
       answer:
-        "The duration is still being confirmed. Please enquire for the latest schedule.",
+        "The programme runs for approximately 12 weeks. Please enquire for the latest schedule.",
     },
     {
       question: "What are the entry requirements?",
       answer:
-        "Entry requirements are being confirmed. A basic familiarity with computers and the internet is helpful. Contact us to discuss your background.",
+        "A basic familiarity with computers and the internet is required. No prior cybersecurity experience is needed. Contact us to discuss your background.",
     },
     {
       question: "Is this programme hands-on?",
       answer:
-        "Yes — the curriculum includes practical cybersecurity projects alongside theoretical modules.",
+        "Yes, the curriculum includes practical cybersecurity projects alongside theoretical modules.",
     },
   ],
 };

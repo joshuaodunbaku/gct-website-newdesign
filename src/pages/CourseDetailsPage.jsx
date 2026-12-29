@@ -47,7 +47,7 @@ export default function CourseDetailsPage() {
                     {cat}
                   </span>
                 ))}
-                {course.isNew && <span className="chip chip--new">New</span>}
+                {course.isNew && <span className="chip chip--new">Hot</span>}
                 <span className="chip chip--level">{course.level}</span>
               </div>
               <div className="course-detail-hero">

@@ -28,7 +28,7 @@ export default function CourseCard({ course }) {
                 {cat}
               </span>
             ))}
-            {course.isNew && <span className="pill pill--sm pill--new">New</span>}
+            {course.isNew && <span className="pill pill--sm pill--new">Hot</span>}
           </div>
 
           <h3 className="course-title">{course.name}</h3>

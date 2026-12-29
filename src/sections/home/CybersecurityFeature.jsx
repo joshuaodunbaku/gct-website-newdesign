@@ -19,14 +19,18 @@ export default function CybersecurityFeature() {
             <div className="row align-items-center g-5 position-relative">
               <div className="col-lg-6">
                 <div className="d-flex flex-wrap gap-2 mb-3">
-                  <span className="pill pill--new">New Programme</span>
-                  <span className="pill">{cs.fee}</span>
+                  <span className="pill pill--new">Hot Course</span>
                 </div>
                 <p className="eyebrow" style={{ color: "var(--gold-deep)" }}>
                   Featured programme
                 </p>
                 <h2 className="section-title">{cs.name}</h2>
                 <p className="section-lead">{cs.hero.description}</p>
+                <div className="cyber-price cyber-price--dark">
+                  <span className="cyber-price__label">Programme fee</span>
+                  <span className="cyber-price__amount">{cs.fee}</span>
+                  <span className="cyber-price__note">{cs.feeNote}</span>
+                </div>
                 <div className="cyber-feature__areas">
                   {AREAS.map((area) => (
                     <span key={area} className="cyber-feature__area">
@@ -51,7 +55,6 @@ export default function CybersecurityFeature() {
                     Enquire Now
                   </Link>
                 </div>
-                <p className="cyber-fee-note mt-3">{cs.feeNote}</p>
               </div>
               <div className="col-lg-6">
                 <div className="inline-photo">

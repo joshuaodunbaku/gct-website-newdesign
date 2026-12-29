@@ -8,6 +8,10 @@ import { cybersecurityProgramme as cs } from "@/data/cybersecurity";
 
 const enquireTo = `/contact?programme=${encodeURIComponent(cs.name)}`;
 
+const infoByLabel = Object.fromEntries(
+  cs.programmeInfo.map((info) => [info.label, info]),
+);
+
 export default function CybersecurityPage() {
   return (
     <>
@@ -29,11 +33,15 @@ export default function CybersecurityPage() {
               <div className="row align-items-center g-5">
                 <div className="col-lg-7">
                   <div className="d-flex flex-wrap gap-2 mb-4">
-                    <span className="chip chip--new">New Programme</span>
-                    <span className="chip chip--level">{cs.fee}</span>
+                    <span className="chip chip--new">Hot Course</span>
                   </div>
                   <h1 className="page-hero__title">{cs.hero.headline}</h1>
                   <p className="page-hero__sub">{cs.hero.description}</p>
+                  <div className="cyber-price">
+                    <span className="cyber-price__label">Programme fee</span>
+                    <span className="cyber-price__amount">{cs.fee}</span>
+                    <span className="cyber-price__note">{cs.feeNote}</span>
+                  </div>
                   <div className="page-hero__actions">
                     <Link to={enquireTo} className="btn btn-dark">
                       Enquire About Enrolment
@@ -45,7 +53,6 @@ export default function CybersecurityPage() {
                       View Curriculum
                     </a>
                   </div>
-                  <p className="cyber-fee-note mt-3">{cs.feeNote}</p>
                 </div>
                 <div className="col-lg-5">
                   <Reveal delay={0.15}>
@@ -96,11 +103,13 @@ export default function CybersecurityPage() {
                     </div>
                     <div>
                       <dt>Fee</dt>
-                      <dd>{cs.fee}</dd>
+                      <dd className="cyber-glance__fee">{cs.fee}</dd>
                     </div>
                     <div>
                       <dt>Format</dt>
-                      <dd>To be confirmed</dd>
+                      <dd className={infoByLabel["Training format"]?.unconfirmed ? "is-unconfirmed" : ""}>
+                        {infoByLabel["Training format"]?.value}
+                      </dd>
                     </div>
                     <div>
                       <dt>Level</dt>
@@ -161,7 +170,7 @@ export default function CybersecurityPage() {
                 </h2>
                 <p className="section-lead">
                   This programme is designed for anyone looking to build a
-                  foundation in cybersecurity — whether you&apos;re starting
+                  foundation in cybersecurity, whether you&apos;re starting
                   fresh or adding security skills to an existing technical
                   background.
                 </p>
@@ -260,7 +269,9 @@ export default function CybersecurityPage() {
                 {cs.programmeInfo.map((info) => (
                   <div key={info.label} className="cyber-info-item">
                     <dt>{info.label}</dt>
-                    <dd>{info.value}</dd>
+                    <dd className={info.unconfirmed ? "is-unconfirmed" : ""}>
+                      {info.value}
+                    </dd>
                   </div>
                 ))}
               </dl>

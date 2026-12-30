@@ -8,9 +8,6 @@ export default function JourneySection() {
         <div className="row g-5">
           <div className="col-lg-5">
             <Reveal>
-              <p className="eyebrow" style={{ color: "var(--gold-deep)" }}>
-                THE JOURNEY
-              </p>
               <h2 className="section-title">
                 From curious
                 <br />
@@ -24,10 +21,10 @@ export default function JourneySection() {
           </div>
 
           <div className="col-lg-7">
-            <div className="journey-list">
-              {JOURNEY.map((step, i) => (
-                <Reveal key={step.number} delay={i * 0.08}>
-                  <div className="journey-row">
+            <Reveal delay={0.1}>
+              <div className="journey-list">
+                {JOURNEY.map((step) => (
+                  <div key={step.number} className="journey-row">
                     <span className="journey-num">{step.number}</span>
                     <span>
                       <h3 className="h5 mb-1">{step.title}</h3>
@@ -37,9 +34,9 @@ export default function JourneySection() {
                       →
                     </span>
                   </div>
-                </Reveal>
-              ))}
-            </div>
+                ))}
+              </div>
+            </Reveal>
           </div>
         </div>
       </div>

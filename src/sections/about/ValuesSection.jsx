@@ -8,9 +8,6 @@ export default function ValuesSection() {
         <Reveal>
           <div className="row">
             <div className="col-lg-8">
-              <p className="eyebrow" style={{ color: "var(--gold-deep)" }}>
-                WHAT WE BELIEVE
-              </p>
               <h2 className="section-title">
                 The principles behind GCTechies.
               </h2>
@@ -22,17 +19,17 @@ export default function ValuesSection() {
           </div>
         </Reveal>
 
-        <div className="values-grid">
-          {VALUES.map((value) => (
-            <Reveal key={value.number} className="h-100">
-              <article className="value-cell h-100">
+        <Reveal delay={0.1}>
+          <div className="values-grid">
+            {VALUES.map((value) => (
+              <article key={value.number} className="value-cell h-100">
                 <span className="value-num">{value.number}</span>
                 <h3>{value.title}</h3>
                 <p>{value.description}</p>
               </article>
-            </Reveal>
-          ))}
-        </div>
+            ))}
+          </div>
+        </Reveal>
       </div>
     </section>
   );

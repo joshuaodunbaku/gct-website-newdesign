@@ -33,7 +33,7 @@ export default function CybersecurityPage() {
               <div className="row align-items-center g-5">
                 <div className="col-lg-7">
                   <div className="d-flex flex-wrap gap-2 mb-4">
-                    <span className="chip chip--new">Hot Course</span>
+                    <span className="chip chip--new">New Programme</span>
                   </div>
                   <h1 className="page-hero__title">{cs.hero.headline}</h1>
                   <p className="page-hero__sub">{cs.hero.description}</p>
@@ -81,9 +81,6 @@ export default function CybersecurityPage() {
           <div className="wrap">
             <div className="topics-layout">
               <Reveal>
-                <p className="eyebrow" style={{ color: "var(--gold-deep)" }}>
-                  {cs.overview.eyebrow}
-                </p>
                 <h2 id="cyber-overview" className="section-title">
                   {cs.overview.title}
                 </h2>
@@ -133,27 +130,24 @@ export default function CybersecurityPage() {
           <div className="wrap">
             <Reveal>
               <div className="mx-auto text-center" style={{ maxWidth: "42rem" }}>
-                <p className="eyebrow" style={{ color: "var(--gold-deep)" }}>
-                  {cs.whyStudy.eyebrow}
-                </p>
                 <h2 id="why-cyber" className="section-title">
                   {cs.whyStudy.title}
                 </h2>
               </div>
             </Reveal>
-            <div className="cards-grid mt-4">
-              {cs.whyStudy.points.map((point, i) => (
-                <Reveal key={point.title} delay={(i % 3) * 0.07} className="h-100">
-                  <article className="card-benefit h-100">
+            <Reveal delay={0.1}>
+              <div className="cards-grid mt-4">
+                {cs.whyStudy.points.map((point, i) => (
+                  <article key={point.title} className="card-benefit h-100">
                     <span className="benefit-num">
                       {String(i + 1).padStart(2, "0")}
                     </span>
                     <h3>{point.title}</h3>
                     <p>{point.text}</p>
                   </article>
-                </Reveal>
-              ))}
-            </div>
+                ))}
+              </div>
+            </Reveal>
           </div>
         </section>
 
@@ -162,9 +156,6 @@ export default function CybersecurityPage() {
           <div className="wrap">
             <div className="topics-layout">
               <Reveal>
-                <p className="eyebrow" style={{ color: "var(--gold-deep)" }}>
-                  {cs.audience.eyebrow}
-                </p>
                 <h2 id="cyber-audience" className="section-title">
                   {cs.audience.title}
                 </h2>
@@ -200,7 +191,6 @@ export default function CybersecurityPage() {
           <div className="wrap">
             <Reveal>
               <div className="mx-auto text-center" style={{ maxWidth: "42rem" }}>
-                <p className="eyebrow">Curriculum</p>
                 <h2 id="cyber-curriculum" className="section-title">
                   Programme modules
                 </h2>
@@ -227,9 +217,6 @@ export default function CybersecurityPage() {
           <div className="wrap">
             <div className="topics-layout">
               <Reveal>
-                <p className="eyebrow" style={{ color: "var(--gold-deep)" }}>
-                  Learning Outcomes
-                </p>
                 <h2 id="cyber-outcomes" className="section-title">
                   What you&apos;ll be able to do
                 </h2>
@@ -258,7 +245,6 @@ export default function CybersecurityPage() {
           <div className="wrap">
             <Reveal>
               <div className="mx-auto text-center" style={{ maxWidth: "42rem" }}>
-                <p className="eyebrow">Programme Information</p>
                 <h2 id="cyber-info" className="section-title">
                   Key details
                 </h2>
@@ -284,9 +270,6 @@ export default function CybersecurityPage() {
           <div className="wrap">
             <div className="topics-layout">
               <Reveal>
-                <p className="eyebrow" style={{ color: "var(--gold-deep)" }}>
-                  FAQ
-                </p>
                 <h2 id="cyber-faq" className="section-title">
                   Frequently asked questions
                 </h2>

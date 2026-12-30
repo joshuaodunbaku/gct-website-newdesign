@@ -18,7 +18,6 @@ export const cybersecurityProgramme = {
   },
 
   overview: {
-    eyebrow: "Programme Overview",
     title: "What is cybersecurity, and why does it matter?",
     paragraphs: [
       "Cybersecurity (also called information technology security or computer security) is the practice of protecting computer systems, networks, programs and data from unauthorised access, theft, damage and disruption.",
@@ -28,7 +27,6 @@ export const cybersecurityProgramme = {
   },
 
   whyStudy: {
-    eyebrow: "Why Study Cybersecurity",
     title: "Why cybersecurity skills are in demand",
     points: [
       {
@@ -55,7 +53,6 @@ export const cybersecurityProgramme = {
   },
 
   audience: {
-    eyebrow: "Who Should Enrol",
     title: "Is this programme right for you?",
     items: [
       "Beginners with an interest in cybersecurity and no prior security experience.",

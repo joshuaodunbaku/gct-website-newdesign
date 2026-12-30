@@ -1,4 +1,5 @@
 import CourseCard from "@/components/course/CourseCard";
+import Reveal from "@/components/ui/Reveal";
 
 export default function CourseGrid({ courses, emptyMessage }) {
   if (!courses || courses.length === 0) {
@@ -10,10 +11,12 @@ export default function CourseGrid({ courses, emptyMessage }) {
   }
 
   return (
-    <div className="cards-grid course-grid">
-      {courses.map((course) => (
-        <CourseCard key={course.slug} course={course} />
-      ))}
-    </div>
+    <Reveal>
+      <div className="cards-grid course-grid">
+        {courses.map((course) => (
+          <CourseCard key={course.slug} course={course} />
+        ))}
+      </div>
+    </Reveal>
   );
 }

@@ -7,9 +7,6 @@ export default function TeachSection() {
       <div className="wrap">
         <Reveal>
           <div className="text-center">
-            <p className="eyebrow" style={{ color: "var(--gold-deep)" }}>
-              WHAT WE TEACH
-            </p>
             <h2 className="section-title">
               Learn the tools.
               <br />
@@ -25,16 +22,16 @@ export default function TeachSection() {
           </div>
         </Reveal>
 
-        <div className="teach-chips">
-          {TEACH_ITEMS.map(({ name, image }) => (
-            <Reveal key={name}>
-              <span className="pill">
+        <Reveal delay={0.1}>
+          <div className="teach-chips">
+            {TEACH_ITEMS.map(({ name, image }) => (
+              <span key={name} className="pill">
                 <img src={image} alt={`${name} logo`} />
                 {name}
               </span>
-            </Reveal>
-          ))}
-        </div>
+            ))}
+          </div>
+        </Reveal>
       </div>
     </section>
   );

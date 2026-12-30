@@ -7,7 +7,6 @@ export default function WhyUsSection() {
       <div className="wrap">
         <Reveal>
           <div className="mx-auto text-center" style={{ maxWidth: "42rem" }}>
-            <p className="eyebrow">WHY GCT</p>
             <h2 className="section-title">More than tutorials.</h2>
             <p className="section-lead mx-auto">
               Develop the skills and experience needed to move from watching
@@ -16,17 +15,17 @@ export default function WhyUsSection() {
           </div>
         </Reveal>
 
-        <div className="cards-grid">
-          {BENEFITS.map((benefit) => (
-            <Reveal key={benefit.number} className="h-100">
-              <article className="card-benefit h-100">
+        <Reveal delay={0.1}>
+          <div className="cards-grid">
+            {BENEFITS.map((benefit) => (
+              <article key={benefit.number} className="card-benefit h-100">
                 <span className="benefit-num">{benefit.number}</span>
                 <h3>{benefit.title}</h3>
                 <p>{benefit.description}</p>
               </article>
-            </Reveal>
-          ))}
-        </div>
+            ))}
+          </div>
+        </Reveal>
       </div>
     </section>
   );

@@ -9,7 +9,6 @@ export default function LearningPathSection() {
         <div className="row align-items-center g-5">
           <div className="col-lg-5">
             <Reveal>
-              <p className="eyebrow">YOUR LEARNING PATH</p>
               <h2 className="section-title">
                 Know exactly what to learn next.
               </h2>

@@ -12,7 +12,6 @@ export default function CoursesSection() {
         <Reveal>
           <div className="row">
             <div className="col-lg-8">
-              <p className="eyebrow">PROGRAMMES</p>
               <h2 className="section-title">
                 Start with the skills.
                 <br />
@@ -26,11 +25,13 @@ export default function CoursesSection() {
           </div>
         </Reveal>
 
-        <div className="cards-grid">
-          {FEATURED.map((course) => (
-            <CourseCard key={course.slug} course={course} />
-          ))}
-        </div>
+        <Reveal delay={0.1}>
+          <div className="cards-grid">
+            {FEATURED.map((course) => (
+              <CourseCard key={course.slug} course={course} />
+            ))}
+          </div>
+        </Reveal>
 
         <Reveal>
           <div className="text-center mt-4">

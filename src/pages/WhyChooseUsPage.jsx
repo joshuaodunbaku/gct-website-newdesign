@@ -102,7 +102,6 @@ export default function WhyChooseUsPage() {
           <div className="wrap">
             <Reveal>
               <div className="mx-auto text-center" style={{ maxWidth: "42rem" }}>
-                <p className="eyebrow">Methodology</p>
                 <h2 id="methodology-heading" className="section-title">
                   A deliberate approach to technical education
                 </h2>
@@ -112,17 +111,21 @@ export default function WhyChooseUsPage() {
                 </p>
               </div>
             </Reveal>
-            <div className="cards-grid mt-4">
-              {methodology.map((m, i) => (
-                <Reveal key={m.step} delay={i * 0.07} className="h-100">
-                  <article className="card-benefit h-100">
-                    <span className="benefit-num">{m.step}</span>
-                    <h3>{m.title}</h3>
-                    <p>{m.text}</p>
-                  </article>
-                </Reveal>
-              ))}
-            </div>
+            <Reveal delay={0.1}>
+              <div className="method-list">
+                {methodology.map((m) => (
+                  <div key={m.step} className="method-row">
+                    <span className="method-row__num" aria-hidden>
+                      {m.step}
+                    </span>
+                    <div>
+                      <h3>{m.title}</h3>
+                      <p>{m.text}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </Reveal>
           </div>
         </section>
 
@@ -134,9 +137,6 @@ export default function WhyChooseUsPage() {
           <div className="wrap">
             <Reveal>
               <div className="mx-auto text-center" style={{ maxWidth: "42rem" }}>
-                <p className="eyebrow" style={{ color: "var(--gold-deep)" }}>
-                  Disciplines
-                </p>
                 <h2 id="disciplines-heading" className="section-title">
                   What we teach
                 </h2>
@@ -146,19 +146,19 @@ export default function WhyChooseUsPage() {
                 </p>
               </div>
             </Reveal>
-            <div className="values-grid mt-4">
-              {disciplines.map((d, i) => (
-                <Reveal key={d.name} delay={(i % 3) * 0.07} className="h-100">
-                  <article className="value-cell h-100">
+            <Reveal delay={0.1}>
+              <div className="values-grid">
+                {disciplines.map((d, i) => (
+                  <article key={d.name} className="value-cell h-100">
                     <span className="value-num">
                       {String(i + 1).padStart(2, "0")}
                     </span>
                     <h3>{d.name}</h3>
                     <p>{d.desc}</p>
                   </article>
-                </Reveal>
-              ))}
-            </div>
+                ))}
+              </div>
+            </Reveal>
           </div>
         </section>
 

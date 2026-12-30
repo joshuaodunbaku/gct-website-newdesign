@@ -66,11 +66,8 @@ export default function StorySection() {
           {/* Text */}
           <div className="col-lg-7">
             <Reveal delay={0.1}>
-              <p className="eyebrow" style={{ color: "var(--gold-deep)" }}>
-                WHY WE EXIST
-              </p>
               <h2
-                className="mt-3 fw-bold"
+                className="fw-bold"
                 style={{
                   fontSize: "clamp(2.25rem, 4.5vw, 3rem)",
                   letterSpacing: "-0.045em",

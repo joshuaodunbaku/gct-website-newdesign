@@ -104,9 +104,6 @@ export default function CourseDetailsPage() {
           <div className="wrap">
             <div className="topics-layout">
               <Reveal>
-                <p className="eyebrow" style={{ color: "var(--gold-deep)" }}>
-                  Curriculum
-                </p>
                 <h2 id="topics-heading" className="section-title">
                   What you&apos;ll learn
                 </h2>
